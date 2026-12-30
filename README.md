@@ -6,8 +6,8 @@ My work combines TypeScript, JavaScript, PHP, PostgreSQL, Craft CMS and Blender.
 
 ## Selected work
 
-- [White Oak Energy](https://whiteoakenergy.org/) — A multilingual investment website with scroll-controlled animation.
-- [White Oak project walkthrough](https://rootstudio.net/work/white-oak-energy) — From aerial footage to a solar park modelled in Blender.
+- [White Oak Energy](https://whiteoakenergy.org/) — I led the visual design and used aerial footage to show where the solar park would sit. On the first scroll, the film moves below the title so visitors can start reading while it plays. [See the JavaScript transition and the park I modelled in Blender](https://rootstudio.net/work/white-oak-energy).
+- [CLP Production](https://clp-production.vercel.app/services) — I built a 3D drone model and programmed the scene in Three.js and React Three Fiber. The drone tilts with the pointer and lifts on hover. Rendering pauses when the scene scrolls out of view.
 - [ECMI Kosovo](https://ecmikosova.org/) — In 2023–2024, I took over an unfinished WordPress site without a technical handover. I worked out how the theme and Elementor pages fit together, finished the site and maintained it. In 2026, I returned with Root Studio to help redesign it.
 - [Diploma verification](https://github.com/ULIKSI/db-schema-repo) — MariaDB schema for tracking applications, document checks and decisions. [Download the Excel dashboard](https://github.com/ULIKSI/db-schema-repo/raw/refs/heads/main/Diploma_Verification.xlsx) to explore 144 fictional cases.
 
